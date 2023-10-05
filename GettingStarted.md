@@ -2,7 +2,7 @@
 
 ## Your First Franchise
 
-The first step upon launching the app is to create a new franchise. A franchise in the context of this app is more flexible than how it is in the game. See the [FAQ](FAQ.md#how-does-a-franchise-differ-in-this-app-from-smb4) for more information.
+The first step upon launching the app is to create a new franchise. A franchise in the context of this app is more flexible than how it is in the game. See the [FAQ](FAQ#how-does-a-franchise-differ-in-this-app-from-smb4) for more information.
 
 Simply click `New Franchise`, give the franchise a name, create it, select it from the list of franchises, and click the `Load` button.
 
