@@ -5,4 +5,5 @@ Welcome to the SmbExplorerCompanion wiki!
 - [About](About)
 - [Installation](Installation)
 - [Getting Started](GettingStarted)
+- [Advanced Usage](AdvancedUsage)
 - [FAQ](FAQ)

@@ -23,10 +23,10 @@ SELECT p.Id,
        psgs.Contact,
        psgs.Speed
 FROM PlayerSeasonBattingStats PSBS
-         JOIN main.PlayerSeasons PS on PS.Id = PSBS.PlayerSeasonId
-         JOIN main.Players P on PS.PlayerId = P.Id
-         JOIN Seasons S on PS.SeasonId = S.Id
-         join main.PlayerSeasonGameStats PSGS on PS.Id = PSGS.PlayerSeasonId
+         JOIN main.PlayerSeasons PS ON PS.Id = PSBS.PlayerSeasonId
+         JOIN main.Players P ON PS.PlayerId = P.Id
+         JOIN Seasons S ON PS.SeasonId = S.Id
+         JOIN main.PlayerSeasonGameStats PSGS ON PS.Id = PSGS.PlayerSeasonId
 WHERE PSBS.IsRegularSeason = 1
   AND PSBS.HomeRuns > 30
   AND PSBS.StolenBases > 30
@@ -44,8 +44,8 @@ SELECT p.Id,
        SUM(PSPS.Losses)                 AS Losses,
        AVG(PSPS.EarnedRunAverage)       AS EarnedRunAverage
 FROM PlayerSeasonPitchingStats PSPS
-         JOIN main.PlayerSeasons PS on PS.Id = PSPS.PlayerSeasonId
-         JOIN main.Players P on P.Id = PS.PlayerId
+         JOIN main.PlayerSeasons PS ON PS.Id = PSPS.PlayerSeasonId
+         JOIN main.Players P ON P.Id = PS.PlayerId
          JOIN main.Seasons S ON PS.SeasonId = S.Id
 WHERE P.PitcherRoleId IS NULL
 GROUP BY p.Id, PlayerName
