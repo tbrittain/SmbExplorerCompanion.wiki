@@ -4,7 +4,7 @@
 
 - Windows 10+
 - SMB4 (PC version only)
-- [SMB Explorer](https://github.com/tbrittain/Smb3Explorer/releases/latest)
+- [SMB Explorer](https://github.com/tbrittain/SMB3Explorer/wiki)
   - A prerequisite of SMB Explorer is the [Microsoft .NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.3-windows-x64-installer?cid=getdotnetcore), which is also required for this application
 
 ## Installation
