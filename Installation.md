@@ -16,4 +16,4 @@
 > You may want to create a shortcut to the application for ease of use.
 > Do not remove the files from the unzipped folder, as they are required for the application to run (including the .exe file itself)
 
-[Next up: Getting Started](GettingStarted)
+[Next up: Getting Started](Getting-Started)
