@@ -29,25 +29,26 @@ All of the screens will be disabled except for `Import Season Data` on the left 
 From here, you will be prompted to 
 1. Select a Season to apply the data to. In this case, it will be the first season of your franchise. Click the `New Season` button at the top of the screen
 
-[[/images/import_screen_1.png|Import Season Data screen with only a new season created]]
-
 1. Select some files that correspond to files exported from SMB Explorer.
 
 The files that are required are:
 
-- Regular Season
+- Regular Season (red in images below)
   - Teams CSV
   - Overall Players CSV
   - Season Pitching CSV
   - Season Batting CSV
   - Season Schedule CSV
-- Playoffs
+- Playoffs (blue in images below)
   - Playoff Pitching CSV
   - Playoff Batting CSV
   - Playoff Schedule CSV
 
-TODO: Image here from SMB Explorer --> the files that are required are the ones that are checked
-https://gist.github.com/TT--/14260aef6c0e31fca5b37e7cb3c53020#adding-images-to-a-github-wiki-page
+These are the files that are exported from SMB Explorer:
+[[/images/smb_explorer_ui.png|Files to export from SMB Explorer]]
+
+And these are the corresponding file selection locations in the import screen:
+[[/images/import_screen_1.png|Import Season Data screen with only a new season created]]
 
 > The Regular Season vs Playoffs imports occur in two different steps, so you can import the regular season data, and then import the playoff data later.
 >
