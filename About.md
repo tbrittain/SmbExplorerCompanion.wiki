@@ -14,4 +14,4 @@ SMB Explorer Companion is a fully-fledged SMB4 franchise stat tracking applicati
 - Season awards tracking, with built in support for MVP, Cy Young, ROY (and 4 runner ups for each of the previous 3), Silver Slugger, and All-Star selections - also fully managed by you, the user
   - Also automatically assigns some awards based on stats (like the Triple Crown, HR Title, Pitching Wins Title, etc. - one per franchise season, not broken down by conference)
 
-[Next up: Getting Started](GettingStarted)
+[Next up: Installation](Installation)
