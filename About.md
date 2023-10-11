@@ -15,3 +15,7 @@ SMB Explorer Companion is a fully-fledged SMB4 franchise stat tracking applicati
   - Also automatically assigns some awards based on stats (like the Triple Crown, HR Title, Pitching Wins Title, etc. - one per franchise season, not broken down by conference)
 
 [Next up: Installation](Installation)
+
+## Walkthrough Video
+
+[![SMB Explorer Companion walkthrough](http://img.youtube.com/vi/XuqC8kJg-5U/0.jpg)](https://youtu.be/XuqC8kJg-5U)
