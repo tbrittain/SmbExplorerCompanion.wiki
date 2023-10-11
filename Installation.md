@@ -9,7 +9,7 @@
 
 ## Installation
 
-- Download the [latest release](https://github.com/tbrittain/SMB3ExplorerCompanion/releases/latest)
+- Download the [latest release](https://github.com/tbrittain/SMBExplorerCompanion/releases/latest)
 - Unzip the contents to a folder of your choice
 - Run `SMB3ExplorerCompanion.exe`
 
