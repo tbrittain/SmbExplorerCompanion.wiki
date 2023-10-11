@@ -16,6 +16,22 @@ In the game, you can create a franchise from a league. If you export that franch
 
 This is something that [I would like to and plan to do](https://github.com/tbrittain/SmbExplorerCompanion/issues/36), but haven't yet had the time to approach. For now, since SMB Explorer has the ability to export the data to CSV files, this app reads the CSV files instead (which is slower, but works for the time being).
 
+## How do I export current season data from SMB Explorer for past seasons?
+
+Currently, there is no way to do this, although in the future I may add this functionality.
+One issue with this might be that incomplete season data is exported. As I was working through
+SMB Explorer, I noticed that some amount of data for retired players seems to be removed, as well
+as possibly the season schedule for all but the current season. If that is the case, that will
+be an issue for this app, as it will not be able to match the data correctly.
+
+## Can I export my franchise to a new league, create a new franchise with a shuffle draft, and import the new league into this app?
+
+Yes, in theory this is supported. If a player from the free agent pool was previously imported into the app, though, and is later re-introduced into the free agent pool, the app will not be able to match the player to the existing player record, and so it will create a new player. This is something that I would like to address in the future, but for now, it is what it is.
+
+## Does this app support SMB3?
+
+No, this app only supports SMB4. It woudn't take much to add support for SMB3, but I am not prioritizing it at this time.
+
 ## Can I change my player/team/division/conference names?
 
 ### Players
