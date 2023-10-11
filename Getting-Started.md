@@ -50,7 +50,7 @@ These are the files that are exported from SMB Explorer:
 And these are the corresponding file selection locations in the import screen:
 [[/images/import_screen_1.png|Import Season Data screen with only a new season created]]
 
-After selecting the corresponding files for a given import (regular season or playoff), simply click the Import button and the data will be imported. This may take a few minutes (depending on the size of the league and number of games played), so be patient. There is a progress indicator showing the progress of the import at the bottom of this screen.
+After selecting the corresponding files for a given import (regular season or playoff), simply click the Import button and the data will be imported. This may take a few minutes (depending on the size of the league and number of games played), [so be patient](FAQ#why-cant-this-app-read-the-game-files-directly). There is a progress indicator showing the progress of the import at the bottom of this screen.
 
 After a successful import, the rest of the screens will then become accessible, including the HoF and Season Awards screens.
 
