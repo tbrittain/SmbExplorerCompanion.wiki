@@ -86,3 +86,5 @@ FROM OpsRankings ORS
          JOIN EraRankings ER ON ORS.SeasonNumber = ER.SeasonNumber
 ORDER BY ORS.SeasonNumber;
 ```
+
+For more examples, see the [CompanionScripts](https://github.com/tbrittain/CompanionScripts) repo.
